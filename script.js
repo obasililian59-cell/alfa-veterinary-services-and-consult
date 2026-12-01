@@ -77,29 +77,3 @@ async function fetchPlaylistVideos() {
 }
 
 fetchPlaylistVideos();
- URL("https://www.googleapis.com/youtube/v3/playlistItems");
-
-  url.search = new URLSearchParams({
-    part: "snippet",
-    maxResults: "50",
-    playlistId: PLAYLIST_ID,
-    key: API_KEY,
-  });
-
-  try {
-    const response = await fetch(url);
-
-    if (!response.ok) {
-      throw new Error(`YouTube API error: ${response.status}`);
-    }
-
-    const data = await response.json();
-
-    console.log(data.items);
-  } catch (error) {
-    console.error("Unable to fetch playlist:", error);
-  }
-}
-
-fetchPlaylistVideos();
-
