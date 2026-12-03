@@ -1,0 +1,3 @@
+[build]
+   pubblish = "."
+   functions = "netlify/functions"
