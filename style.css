@@ -31,11 +31,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-<<<<<<< HEAD
   padding: 12px 6%;
-=======
-  padding: 20px 6%;
->>>>>>> origin/main
   position: absolute;
   top: 0;
   left: 0;
@@ -163,10 +159,7 @@ body {
   padding: 24px;
   background-color: rgba(11, 90, 46, 0.3);
   border-radius: 12px;
-<<<<<<< HEAD
   margin-block-start: 25px;
-=======
->>>>>>> origin/main
 }
 
 .hero-motto {
@@ -256,10 +249,7 @@ body {
   font-size: clamp(2rem, 4vw, 2.8rem);
   line-height: 1.2;
   margin-block-end: 16px;
-<<<<<<< HEAD
   margin-block-start: 16px;
-=======
->>>>>>> origin/main
 }
 
 .section-heading p:last-child {
@@ -294,11 +284,7 @@ body {
   display: block;
   width: 100%;
   height: 200px;
-<<<<<<< HEAD
   object-fit: contain;
-=======
-  object-fit: cover;
->>>>>>> origin/main
 }
 
 .product-info {
@@ -316,7 +302,6 @@ body {
   line-height: 1.6;
 }
 
-<<<<<<< HEAD
 .catalogue-category {
   padding-block: 40px;
 }
@@ -328,8 +313,6 @@ body {
   text-align: center;
 }
 
-=======
->>>>>>> origin/main
 /* Services Section */
 .services {
   padding-block: 80px;
@@ -399,10 +382,6 @@ body {
   object-position: center;
 }
 
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/main
 .about-content h2 {
   color: var(--color-primary);
   font-size: clamp(2rem, 4vw, 2.8rem);
@@ -455,7 +434,6 @@ body {
   background-color: #c99500;
 }
 
-<<<<<<< HEAD
 .mission-vision {
   padding-block: 80px;
   padding-inline: 8%;
@@ -985,8 +963,6 @@ body {
   line-height: 1.6;
 }
 
-=======
->>>>>>> origin/main
 /* Mobile Navigation */
 @media (max-width: 720px) {
   .site-header {
@@ -1114,7 +1090,6 @@ body {
   .about-content h2 {
     font-size: 2rem;
   }
-<<<<<<< HEAD
 
   .resources {
     padding-block: 60px;
@@ -1160,8 +1135,6 @@ body {
   .values-container {
     grid-template-columns: 1fr;
   }
-=======
->>>>>>> origin/main
 }
 
 @media (min-width: 721px) {
@@ -1169,12 +1142,9 @@ body {
     margin-block-start: 60px;
   }
 }
-<<<<<<< HEAD
 
 @media (max-width: 900px) {
   .contact-info {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-=======
->>>>>>> origin/main
