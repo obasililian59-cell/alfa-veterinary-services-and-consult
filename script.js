@@ -19,6 +19,7 @@ siteNav.querySelectorAll("a").forEach((link) => {
   });
 });
 
+<<<<<<< HEAD
 const videoGrid = document.querySelector("#video-grid");
 const mainPlayer = document.querySelector("#main-video-player");
 
@@ -29,11 +30,40 @@ async function fetchPlayListVideos() {
 
     if (!response.ok) {
       throw new Error(videos.error || "Request failed");
+=======
+const API_KEY = "AIzaSyCWyl0iCJT_NIjt717v_KSFfVj61NEwUzE";
+
+const PLAYLIST_ID = "PLzW8JHO6WOY3cpdz6edXgnsMWTg360xfe";
+
+const videoGrid = document.querySelector("#video-grid");
+const mainPlayer = document.querySelector("#main-video-player");
+
+async function fetchPlaylistVideos() {
+  const url = new URL("https://www.googleapis.com/youtube/v3/playlistItems");
+
+  url.search = new URLSearchParams({
+    part: "snippet",
+    maxResults: "50",
+    playlistId: PLAYLIST_ID,
+    key: API_KEY,
+  });
+
+  try {
+    const response = await fetch(url);
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error?.message || "Request failed");
+>>>>>>> origin/main
     }
 
     videoGrid.innerHTML = "";
 
+<<<<<<< HEAD
     videos.forEach((item) => {
+=======
+    data.items.forEach((item) => {
+>>>>>>> origin/main
       const video = item.snippet;
       const videoId = video.resourceId.videoId;
       const thumbnail = video.thumbnails.medium.url;
@@ -51,9 +81,17 @@ async function fetchPlayListVideos() {
       card.append(image, title);
 
       card.addEventListener("click", () => {
+<<<<<<< HEAD
         mainPlayer.src = `https://www:youtube.com/embed/${videoId}?list=PLSUEqZ8zbU2Y`;
         mainPlayer.title = video.title;
       });
+=======
+        mainPlayer.src = `https://www.youtube.com/embed/${videoId}?list=${PLAYLIST_ID}`;
+
+        mainPlayer.title = video.title;
+      });
+
+>>>>>>> origin/main
       videoGrid.appendChild(card);
     });
   } catch (error) {
@@ -61,6 +99,7 @@ async function fetchPlayListVideos() {
   }
 }
 
+<<<<<<< HEAD
 fetchPlayListVideos();
 
 const backToTopButton = document.getElementById("backToTop");
@@ -81,3 +120,6 @@ if (backToTopButton) {
     });
   });
 }
+=======
+fetchPlaylistVideos();
+>>>>>>> origin/main
