@@ -2,7 +2,7 @@ exports.handler = async () => {
   const API_KEY = process.env.YOUTUBE_API_KEY;
   const PLAYLIST_ID = "PLSUEqZ8zbU2Y";
 
-  if (API_KEY) {
+  if (!API_KEY) {
     return {
       statusCode: 500,
       body: JSON.stringify({
